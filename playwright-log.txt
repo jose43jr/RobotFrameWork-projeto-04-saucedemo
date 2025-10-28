@@ -1,0 +1,60 @@
+{"level":30,"time":"2025-10-28T03:23:28.006Z","pid":8456,"hostname":"FeitosaJr","msg":"Listening on 127.0.0.1:55537"}
+{"level":30,"time":"2025-10-28T03:23:28.088Z","pid":8456,"hostname":"FeitosaJr","msg":"Start of node method newBrowser"}
+{"level":30,"time":"2025-10-28T03:23:28.145Z","pid":8456,"hostname":"FeitosaJr","msg":"Adding browser to stack: chromium, version: 141.0.7390.37"}
+{"level":30,"time":"2025-10-28T03:23:28.146Z","pid":8456,"hostname":"FeitosaJr","msg":"Adding 0 contexts to browser"}
+{"level":30,"time":"2025-10-28T03:23:28.146Z","pid":8456,"hostname":"FeitosaJr","msg":"End of node method newBrowser"}
+{"level":30,"time":"2025-10-28T03:23:28.152Z","pid":8456,"hostname":"FeitosaJr","msg":"Start of node method newPage"}
+{"level":30,"time":"2025-10-28T03:23:28.152Z","pid":8456,"hostname":"FeitosaJr","msg":"currentBrowser: {\"name\":\"chromium\",\"browser\":{\"_type\":\"Browser\",\"_guid\":\"browser@8b76def31c9297dd0ba297cfe8cd073e\"},\"headless\":true,\"_contextStack\":[],\"id\":\"browser=ff0c61c9-4352-48de-98b9-172c3e49557c\"}"}
+{"level":30,"time":"2025-10-28T03:23:28.159Z","pid":8456,"hostname":"FeitosaJr","msg":"Setting default timeout for context context=a000bce0-1a4f-4c46-bdc8-1587e89d41c0 to 10000"}
+{"level":30,"time":"2025-10-28T03:23:28.159Z","pid":8456,"hostname":"FeitosaJr","msg":"Changed active context: context=a000bce0-1a4f-4c46-bdc8-1587e89d41c0"}
+{"level":30,"time":"2025-10-28T03:23:28.221Z","pid":8456,"hostname":"FeitosaJr","msg":"Video path: undefined"}
+{"level":30,"time":"2025-10-28T03:23:28.221Z","pid":8456,"hostname":"FeitosaJr","msg":"Changed active page"}
+{"level":30,"time":"2025-10-28T03:23:31.939Z","pid":8456,"hostname":"FeitosaJr","msg":"End of node method newPage"}
+{"level":30,"time":"2025-10-28T03:23:31.943Z","pid":8456,"hostname":"FeitosaJr","msg":"Start of node method fillText"}
+{"level":30,"time":"2025-10-28T03:23:31.943Z","pid":8456,"hostname":"FeitosaJr","msg":"Strict mode is enabled, find Locator with id=user-name in page."}
+{"level":30,"time":"2025-10-28T03:23:31.966Z","pid":8456,"hostname":"FeitosaJr","msg":"End of node method fillText"}
+{"level":30,"time":"2025-10-28T03:23:31.970Z","pid":8456,"hostname":"FeitosaJr","msg":"Start of node method fillText"}
+{"level":30,"time":"2025-10-28T03:23:31.970Z","pid":8456,"hostname":"FeitosaJr","msg":"Strict mode is enabled, find Locator with id=password in page."}
+{"level":30,"time":"2025-10-28T03:23:31.975Z","pid":8456,"hostname":"FeitosaJr","msg":"End of node method fillText"}
+{"level":30,"time":"2025-10-28T03:23:31.977Z","pid":8456,"hostname":"FeitosaJr","msg":"Start of node method click"}
+{"level":30,"time":"2025-10-28T03:23:31.977Z","pid":8456,"hostname":"FeitosaJr","msg":"Strict mode is enabled, find Locator with id=login-button in page."}
+{"level":30,"time":"2025-10-28T03:23:32.032Z","pid":8456,"hostname":"FeitosaJr","msg":"End of node method click"}
+{"level":30,"time":"2025-10-28T03:23:32.039Z","pid":8456,"hostname":"FeitosaJr","msg":"Start of node method getText"}
+{"level":30,"time":"2025-10-28T03:23:32.039Z","pid":8456,"hostname":"FeitosaJr","msg":"Strict mode is enabled, find Locator with css=.title in page."}
+{"level":30,"time":"2025-10-28T03:23:32.058Z","pid":8456,"hostname":"FeitosaJr","msg":"Retrieved text for element css=.title containing Products"}
+{"level":30,"time":"2025-10-28T03:23:32.058Z","pid":8456,"hostname":"FeitosaJr","msg":"End of node method getText"}
+{"level":30,"time":"2025-10-28T03:23:32.061Z","pid":8456,"hostname":"FeitosaJr","msg":"Start of node method closeBrowser"}
+{"level":30,"time":"2025-10-28T03:23:32.064Z","pid":8456,"hostname":"FeitosaJr","msg":"Removed page=4646cd0d-064c-4728-8ff9-ceffd2318e7c from context=a000bce0-1a4f-4c46-bdc8-1587e89d41c0 page stack"}
+{"level":30,"time":"2025-10-28T03:23:32.093Z","pid":8456,"hostname":"FeitosaJr","msg":"End of node method closeBrowser"}
+================= Original suppressed error =================
+Error: Browser has been closed.
+    at PlaywrightState.getActiveBrowser (C:\Miniconda3\Lib\site-packages\Browser\wrapper\index.js:12672:15)
+    at PlaywrightServer.getActiveBrowser (C:\Miniconda3\Lib\site-packages\Browser\wrapper\index.js:13622:59)
+    at PlaywrightServer.setTimeout (C:\Miniconda3\Lib\site-packages\Browser\wrapper\index.js:13873:57)
+    at Object.onReceiveHalfClose (C:\Miniconda3\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server.js:1464:25)
+    at BaseServerInterceptingCall.maybePushNextMessage (C:\Miniconda3\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server-interceptors.js:595:31)
+    at BaseServerInterceptingCall.handleEndEvent (C:\Miniconda3\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server-interceptors.js:635:14)
+    at ServerHttp2Stream.<anonymous> (C:\Miniconda3\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server-interceptors.js:394:18)
+    at ServerHttp2Stream.emit (node:events:531:35)
+    at endReadableNT (node:internal/streams/readable:1698:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:90:21)
+=============================================================
+{"level":30,"time":"2025-10-28T03:23:32.098Z","pid":8456,"hostname":"FeitosaJr","msg":"Start of node method getBrowserCatalog"}
+{"level":30,"time":"2025-10-28T03:23:32.098Z","pid":8456,"hostname":"FeitosaJr","msg":"End of node method getBrowserCatalog"}
+================= Original suppressed error =================
+Error: Browser has been closed.
+    at PlaywrightState.getActiveBrowser (C:\Miniconda3\Lib\site-packages\Browser\wrapper\index.js:12672:15)
+    at PlaywrightServer.getActiveBrowser (C:\Miniconda3\Lib\site-packages\Browser\wrapper\index.js:13622:59)
+    at PlaywrightServer.setTimeout (C:\Miniconda3\Lib\site-packages\Browser\wrapper\index.js:13873:57)
+    at Object.onReceiveHalfClose (C:\Miniconda3\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server.js:1464:25)
+    at BaseServerInterceptingCall.maybePushNextMessage (C:\Miniconda3\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server-interceptors.js:595:31)
+    at BaseServerInterceptingCall.handleEndEvent (C:\Miniconda3\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server-interceptors.js:635:14)
+    at ServerHttp2Stream.<anonymous> (C:\Miniconda3\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server-interceptors.js:394:18)
+    at ServerHttp2Stream.emit (node:events:531:35)
+    at endReadableNT (node:internal/streams/readable:1698:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:90:21)
+=============================================================
+{"level":30,"time":"2025-10-28T03:23:32.101Z","pid":8456,"hostname":"FeitosaJr","msg":"Start of node method getBrowserCatalog"}
+{"level":30,"time":"2025-10-28T03:23:32.101Z","pid":8456,"hostname":"FeitosaJr","msg":"End of node method getBrowserCatalog"}
+{"level":30,"time":"2025-10-28T03:23:32.132Z","pid":8456,"hostname":"FeitosaJr","msg":"Start of node method closeAllBrowsers"}
+{"level":30,"time":"2025-10-28T03:23:32.132Z","pid":8456,"hostname":"FeitosaJr","msg":"End of node method closeAllBrowsers"}

@@ -1,0 +1,117 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Robot 7.3.2 (Python 3.13.5 on win32)" generated="2025-10-28T00:23:27.352281" rpa="false" schemaversion="5">
+<suite id="s1" name="Fluxo Login" source="H:\Cypress\projeto-04-robot-saucedemo\fluxo_login.robot">
+<test id="s1-t1" name="Login Válido - Usuário Standard" line="8">
+<kw name="New Browser" owner="Browser">
+<msg time="2025-10-28T00:23:27.551567" level="INFO">{"browser": "chromium", "headless": true, "chromiumSandbox": false, "devtools": false, "handleSIGHUP": true, "handleSIGINT": true, "handleSIGTERM": true, "slowMo": 0.0, "timeout": 30000.0, "tracesDir": "H:\\Cypress\\projeto-04-robot-saucedemo\\browser\\traces\\temp\\7a9d739b-7cdc-4b96-a2f3-98208549dbab"}</msg>
+<msg time="2025-10-28T00:23:27.568561" level="INFO">Starting Browser process C:\Miniconda3\Lib\site-packages\Browser\wrapper\index.js using at 127.0.0.1:55537</msg>
+<msg time="2025-10-28T00:23:28.159201" level="INFO">Successfully created browser with options: {"browser":"chromium","headless":true,"chromiumSandbox":false,"devtools":false,"handleSIGHUP":true,"handleSIGINT":true,"handleSIGTERM":true,"slowMo":0,"timeout":30000,"tracesDir":"H:\\Cypress\\projeto-04-robot-saucedemo\\browser\\traces\\temp\\7a9d739b-7cdc-4b96-a2f3-98208549dbab"}</msg>
+<arg>chromium</arg>
+<arg>headless=true</arg>
+<tag>BrowserControl</tag>
+<tag>Setter</tag>
+<doc>Create a new playwright Browser with specified options.</doc>
+<status status="PASS" start="2025-10-28T00:23:27.551022" elapsed="0.608490"/>
+</kw>
+<kw name="New Page" owner="Browser">
+<msg time="2025-10-28T00:23:31.952807" level="INFO">Successfully initialized new page object and opened url: https://www.saucedemo.com/</msg>
+<msg time="2025-10-28T00:23:31.952891" level="INFO">No context was open. New context was automatically opened when this page is created.</msg>
+<arg>https://www.saucedemo.com/</arg>
+<tag>BrowserControl</tag>
+<tag>Setter</tag>
+<doc>Open a new Page.</doc>
+<status status="PASS" start="2025-10-28T00:23:28.160061" elapsed="3.792997"/>
+</kw>
+<kw name="Fill Text" owner="Browser">
+<msg time="2025-10-28T00:23:31.953866" level="INFO">Fills the text 'standard_user' in the given field.</msg>
+<arg>id=user-name</arg>
+<arg>standard_user</arg>
+<tag>PageContent</tag>
+<tag>Setter</tag>
+<doc>Clears and fills the given ``txt`` into the text field found by ``selector``.</doc>
+<status status="PASS" start="2025-10-28T00:23:31.953370" elapsed="0.026279"/>
+</kw>
+<kw name="Fill Text" owner="Browser">
+<msg time="2025-10-28T00:23:31.980641" level="INFO">Fills the text 'secret_sauce' in the given field.</msg>
+<arg>id=password</arg>
+<arg>secret_sauce</arg>
+<tag>PageContent</tag>
+<tag>Setter</tag>
+<doc>Clears and fills the given ``txt`` into the text field found by ``selector``.</doc>
+<status status="PASS" start="2025-10-28T00:23:31.979977" elapsed="0.007622"/>
+</kw>
+<kw name="Click" owner="Browser">
+<msg time="2025-10-28T00:23:31.988319" level="INFO">Clicks the element 'id=login-button'.</msg>
+<arg>id=login-button</arg>
+<tag>PageContent</tag>
+<tag>Setter</tag>
+<doc>Simulates mouse click on the element found by ``selector``.</doc>
+<status status="PASS" start="2025-10-28T00:23:31.987872" elapsed="0.057352"/>
+</kw>
+<kw name="Wait Until Keyword Succeeds" owner="BuiltIn">
+<kw name="URL Deve Conter Inventory">
+<kw name="Get Url" owner="Browser">
+<msg time="2025-10-28T00:23:32.048908" level="INFO">${url_atual} = https://www.saucedemo.com/inventory.html</msg>
+<var>${url_atual}</var>
+<tag>Assertion</tag>
+<tag>Getter</tag>
+<tag>PageContent</tag>
+<doc>Returns the current URL.</doc>
+<status status="PASS" start="2025-10-28T00:23:32.046459" elapsed="0.002486"/>
+</kw>
+<kw name="Should Contain" owner="BuiltIn">
+<arg>${url_atual}</arg>
+<arg>inventory.html</arg>
+<doc>Fails if ``container`` does not contain ``item`` one or more times.</doc>
+<status status="PASS" start="2025-10-28T00:23:32.049079" elapsed="0.000205"/>
+</kw>
+<status status="PASS" start="2025-10-28T00:23:32.046105" elapsed="0.003262"/>
+</kw>
+<arg>5s</arg>
+<arg>500ms</arg>
+<arg>URL Deve Conter Inventory</arg>
+<doc>Runs the specified keyword and retries if it fails.</doc>
+<status status="PASS" start="2025-10-28T00:23:32.045556" elapsed="0.003864"/>
+</kw>
+<kw name="Get Text" owner="Browser">
+<msg time="2025-10-28T00:23:32.071033" level="INFO">Text: 'Products'</msg>
+<msg time="2025-10-28T00:23:32.071179" level="INFO">${titulo} = Products</msg>
+<var>${titulo}</var>
+<arg>css=.title</arg>
+<tag>Assertion</tag>
+<tag>Getter</tag>
+<tag>PageContent</tag>
+<doc>Returns text attribute of the element found by ``selector``.</doc>
+<status status="PASS" start="2025-10-28T00:23:32.049600" elapsed="0.021604"/>
+</kw>
+<kw name="Should Be Equal" owner="BuiltIn">
+<arg>${titulo}</arg>
+<arg>Products</arg>
+<doc>Fails if the given objects are unequal.</doc>
+<status status="PASS" start="2025-10-28T00:23:32.071469" elapsed="0.000269"/>
+</kw>
+<kw name="Close Browser" owner="Browser">
+<msg time="2025-10-28T00:23:32.106360" level="INFO">Closed browser</msg>
+<tag>BrowserControl</tag>
+<tag>Setter</tag>
+<doc>Closes the current browser.</doc>
+<status status="PASS" start="2025-10-28T00:23:32.071911" elapsed="0.034585"/>
+</kw>
+<doc>Faz login no SauceDemo e valida que entrou na página de produtos.</doc>
+<status status="PASS" start="2025-10-28T00:23:27.550066" elapsed="4.556854"/>
+</test>
+<status status="PASS" start="2025-10-28T00:23:27.353384" elapsed="4.757935"/>
+</suite>
+<statistics>
+<total>
+<stat pass="1" fail="0" skip="0">All Tests</stat>
+</total>
+<tag>
+</tag>
+<suite>
+<stat name="Fluxo Login" id="s1" pass="1" fail="0" skip="0">Fluxo Login</stat>
+</suite>
+</statistics>
+<errors>
+</errors>
+</robot>
